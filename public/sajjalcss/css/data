@@ -1,0 +1,380 @@
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+
+@media only screen and (min-width: 240px) and (max-width: 480px) {
+    /* Trainer Page */
+    .example {
+        background: pink;
+    }
+    .trainersection {
+        position: relative;
+        top: 30px;
+        margin-bottom: 490px;
+    }
+    .cardname {
+        text-align: left;
+        margin-left: -110px;
+    }
+    .cardstar {
+        text-align: left;
+        margin-left: -9px;
+    }
+    .cardlast {
+        text-align: left;
+        margin-left: -9px;
+    }
+    .icontext .icontextdetail {
+        width: 100%;
+        font-size: 15px;
+    }
+    .smallbox .card {
+        margin-top: 20px;
+    }
+    .smallbox .card-body img {
+        position: relative;
+        left: 243px;
+    }
+    .largebox .card {
+        margin-top: 20px;
+        height: 200px;
+        text-align: center;
+    }
+    .largebox .card-body img {
+        position: relative;
+        left: 131px;
+    }
+    .imagetrainer h5 {
+        margin-left: 85px;
+        margin-top: -55px;
+    }
+    .imagetrainer h6 {
+        margin-left: 85px;
+        margin-top: -5px;
+    }
+    .sidebox p {
+        position: relative;
+        left: 245px;
+        bottom: 868px;
+        height: 45px;
+    }
+    .myfooter {
+        margin-top: -930px;
+    }
+    /* Blog Page */
+    .blogdetail h1 {
+        font-size: 40px;
+        margin-bottom: 30px;
+        display: inline-block;
+    }
+    .listicon {
+        width: 100%;
+    }
+    .detail {
+        margin-left: 20px;
+        margin-top: -20px;
+        display: inline-block;
+    }
+    .bgcolor {
+        position: relative;
+        top: 800px;
+    }
+    /* About */
+    .outerboxes {
+        height: 500px;
+    }
+    .aboutparagraph p {
+        margin-left: 20px;
+        margin-top: -30px;
+    }
+    .aboutlastbtn {
+        margin-top: 800px;
+        margin-bottom: -400px;
+    }
+}
+
+
+/* IPhone 6/7/8 */
+
+@media only screen and (min-width: 375px) and (max-width: 667px) {
+    .example {
+        background: pink;
+    }
+    .trainersection {
+        position: relative;
+        top: 30px;
+        margin-bottom: 490px;
+    }
+    .cardname {
+        text-align: left;
+        margin-left: -120px;
+    }
+    .cardstar {
+        text-align: left;
+        margin-left: -9px;
+    }
+    .cardlast {
+        text-align: left;
+        margin-left: -9px;
+    }
+    .sidebox p {
+        margin-top: 10px;
+        margin-left: 15px;
+    }
+    .icontext .icontextdetail {
+        width: 100%;
+        font-size: 15px;
+    }
+    .smallbox .card {
+        margin-top: 20px;
+    }
+    .smallbox .card-body img {
+        position: relative;
+        left: 257px;
+    }
+    .largebox .card {
+        margin-top: 20px;
+        height: 200px;
+        text-align: center;
+    }
+    .largebox .card-body img {
+        position: relative;
+        left: 139px;
+    }
+    .aboutbutton {
+        margin-top: -20px;
+        margin-bottom: 20px;
+    }
+}
+
+
+/* IPhone 6/7/8 Plus */
+
+@media only screen and (min-width: 414px) and (max-width: 763px) {
+    .example {
+        background: pink;
+    }
+    .trainersection {
+        position: relative;
+        top: 30px;
+        margin-bottom: 490px;
+    }
+    .cardname {
+        text-align: left;
+        margin-left: -120px;
+    }
+    .cardstar {
+        text-align: left;
+        margin-left: -9px;
+    }
+    .cardlast {
+        text-align: left;
+        margin-left: -9px;
+    }
+    .sidebox p {
+        margin-top: 35px;
+        margin-left: 55px;
+    }
+    .icontext .icontextdetail {
+        width: 100%;
+        font-size: 15px;
+    }
+    .smallbox .card {
+        margin-top: 20px;
+    }
+    .smallbox .card-body img {
+        position: relative;
+        left: 297px;
+    }
+    .largebox .card {
+        margin-top: 20px;
+        height: 200px;
+        text-align: center;
+    }
+    .largebox .card-body img {
+        position: relative;
+        left: 160px;
+    }
+    .aboutbutton {
+        margin-top: -20px;
+        margin-bottom: 20px;
+    }
+}
+
+
+/* I PAD */
+
+@media only screen and (min-width: 600px) and (max-width: 768px) {
+    .example {
+        background: pink;
+    }
+    .blogdetail h1 {
+        font-size: 40px;
+        margin-bottom: 30px;
+        display: inline-block;
+    }
+    .blogdetail p {
+        display: block;
+    }
+    .bgcolor {
+        position: relative;
+        top: 180px;
+    }
+    .imagepic img {
+        margin-top: 300px;
+        height: 450px;
+    }
+    .cardname {
+        text-align: center;
+    }
+    .cardstar {
+        text-align: center;
+    }
+    .cardlast {
+        text-align: center;
+    }
+    .icontext {
+        width: 100%;
+        padding-top: 40px;
+    }
+    .smallbox .card {
+        width: 115px;
+        height: 160px;
+    }
+    .smallbox .card-body {
+        width: 110px;
+        position: relative;
+        top: -20px;
+    }
+    .smallbox .card-body img {
+        margin-left: -45px;
+        margin-top: 19px;
+    }
+    .smallbox .card-body h6 {
+        font-size: 10px;
+    }
+    .smallbox .card-body p {
+        font-size: 10px;
+    }
+    .smallbox .card-body span {
+        font-size: 10px;
+        padding-bottom: 10px;
+    }
+    .largebox .card {
+        width: 175px;
+        height: 300px;
+        padding-left: 50px;
+    }
+    .largebox .card-body {
+        width: 110px;
+        position: relative;
+        top: -20px;
+        text-align: center;
+    }
+    .white-card {
+        width: 310px;
+    }
+    .largebox .card-body img {
+        margin-left: -119px;
+        margin-top: 20px;
+    }
+    .imagetrainer img {
+        margin-left: -20px;
+        margin-top: -10px;
+    }
+}
+
+
+/* Kindle Fire */
+
+@media only screen and (min-width: 768px) and (max-width: 992px) {
+    .example {
+        background: pink;
+    }
+    .blogdetail h1 {
+        font-size: 40px;
+        margin-bottom: 30px;
+        display: inline-block;
+    }
+    .blogdetail p {
+        display: block;
+    }
+    .bgcolor {
+        position: relative;
+        top: 180px;
+    }
+    .imagepic img {
+        margin-top: 300px;
+        height: 450px;
+    }
+    .cardname {
+        text-align: center;
+    }
+    .cardstar {
+        text-align: center;
+    }
+    .cardlast {
+        text-align: center;
+    }
+    .icontext {
+        width: 100%;
+        padding-top: 40px;
+    }
+    .smallbox .card {
+        width: 115px;
+        height: 160px;
+    }
+    .smallbox .card-body {
+        width: 110px;
+        position: relative;
+        top: -20px;
+    }
+    .smallbox .card-body img {
+        margin-left: -45px;
+        margin-top: 19px;
+    }
+    .smallbox .card-body h6 {
+        font-size: 10px;
+    }
+    .smallbox .card-body p {
+        font-size: 10px;
+    }
+    .smallbox .card-body span {
+        font-size: 10px;
+        padding-bottom: 10px;
+    }
+    .largebox .card {
+        width: 175px;
+        height: 300px;
+        padding-left: 50px;
+    }
+    .largebox .card-body {
+        width: 110px;
+        position: relative;
+        top: -20px;
+        text-align: center;
+    }
+    .white-card {
+        width: 310px;
+    }
+    .largebox .card-body img {
+        margin-left: -119px;
+        margin-top: 20px;
+    }
+    .imagetrainer img {
+        margin-left: -20px;
+        margin-top: -10px;
+    }
+    .blog {
+        margin-bottom: 30px;
+    }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .example {
+        background: pink;
+    }
+}
+
+
+/*only ipad*/
+
+@media all and (device-width: 768px) and (device-height: 1024px) and (orientation:portrait) {}

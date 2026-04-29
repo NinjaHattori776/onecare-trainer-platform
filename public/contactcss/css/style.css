@@ -1,0 +1,824 @@
+/* font-family link 
+   @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+   @import url('https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@300;400;500;600;700&display=swap');
+   font-family: 'Roboto', sans-serif;
+   font-family: 'Hind Vadodara', sans-serif; 
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@300;400;500;600;700&display=swap');
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Roboto', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* default works on anchor */
+
+a,
+.section1,
+.section2,
+.section3,
+.section4,
+.section5 {
+    font-family: 'Roboto', sans-serif;
+}
+
+
+/* loader */
+
+#loading {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #fff url('../img/logo.gif')no-repeat center center;
+    z-index: 99999;
+}
+
+
+/* body */
+
+body {
+    overflow-x: hidden;
+    background: #FEFEFE;
+}
+
+
+/* navbar  */
+
+nav {
+    background-color: #ffffff;
+    position: relative;
+}
+
+nav .navbar {
+    background-color: #ffffff;
+}
+
+.navbar .navbar-brand img {
+    padding-top: 5px;
+    ;
+    width: 204px;
+    height: 55px;
+}
+
+.navbar .navbar-nav .nav-item .nav-link {
+    width: 130px;
+    height: 23px;
+    font-size: 15px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.navbar .form-inline .nav-link {
+    width: 97px;
+    height: 23px;
+    font-weight: 500;
+    font-size: 15px;
+    color: #FFD64E;
+    line-height: 23px;
+}
+
+.navbar .form-inline .butto {
+    background: linear-gradient(276.45deg, #FFD64E 0%, #F78867 98.5%);
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+    width: 150px;
+    height: 50px;
+    font-weight: 500;
+    box-shadow: 0px 20px 100px rgba(113, 173, 245, 0.2);
+}
+
+
+/* section1  */
+
+.section1 {
+    height: 800;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    font-family: 'Roboto', sans-serif;
+    background: url('../img/Shapes\ and\ light.png'), #FEFEFE;
+    padding-top: 80px;
+}
+
+.section1 .section1_p {
+    padding-top: 120px;
+    padding-bottom: 130px;
+    line-height: 17px;
+}
+
+.section1 .section1_left {
+    padding-top: 70px;
+    padding-left: 50px;
+    padding-right: 30px;
+}
+
+.section1 .section1_left span {
+    color: rgba(249, 136, 102, 1);
+    line-height: 17px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.section1 .section1_left h1 {
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 36px;
+}
+
+.section1 .section1_left p {
+    width: 401px;
+    height: 126px;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 21px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.4);
+    margin-bottom: 0px;
+    ;
+}
+
+.section1 .section1_left h2 {
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.section1 .section1_left .btu {
+    font-weight: 700;
+    background: linear-gradient(96.29deg, #F78867 0%, #FFD64E 99.01%);
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 16px;
+    width: 200px;
+    height: 60px;
+    left: 110px;
+    top: 657px;
+    border-radius: 15px;
+}
+
+
+/* section1_right */
+
+.section1 .section1_right {
+    padding-top: 90px;
+    padding-left: 90px;
+    height: auto;
+}
+
+
+/* card1 */
+
+.section1 .section1_right .card1 {
+    Width: 280px;
+    height: 150px;
+    border-radius: 15px;
+    background: rgba(247, 136, 103, 1);
+    position: absolute;
+    box-shadow: 0px 20px 100px rgba(113, 173, 245, 0.2);
+    top: 60px;
+}
+
+.section1 .section1_right .card1 .arrow {
+    position: absolute;
+    right: 0;
+}
+
+.section1 .section1_right .card1 .avatar {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    top: 30%;
+    left: 10%;
+}
+
+.section1 .section1_right .card1 h2 {
+    color: rgba(255, 255, 255);
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 700;
+    width: 110px;
+    height: 46px;
+    position: absolute;
+    top: 25%;
+    left: 35%;
+}
+
+.section1 .section1_right .card1 span {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 11px;
+    line-height: 14px;
+    font-weight: 700;
+    width: 76px;
+    position: absolute;
+    top: 62%;
+    left: 35%;
+}
+
+
+/* card 2 */
+
+.section1 .section1_right .card2 {
+    Width: 280px;
+    height: 150px;
+    background: rgba(255, 255, 255, 1);
+    position: absolute;
+    left: 15%;
+    top: 60%;
+    border-radius: 15px !important;
+    box-shadow: 0px 20px 100px rgba(113, 173, 245, 0.2);
+}
+
+.section1 .section1_right .card2 .arrow {
+    position: absolute;
+    right: 0;
+}
+
+.section1 .section1_right .card2 .avatar {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    top: 30%;
+    left: 10%;
+}
+
+.section1 .section1_right .card2 h2 {
+    color: rgba(0, 0, 0, 0.7);
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 700;
+    width: 110px;
+    height: 46px;
+    position: absolute;
+    top: 25%;
+    left: 35%;
+}
+
+.section1 .section1_right .card2 span {
+    color: rgba(0, 0, 0, 0.7);
+    font-size: 11px;
+    line-height: 14px;
+    font-weight: 700;
+    width: 76px;
+    position: absolute;
+    top: 62%;
+    left: 35%;
+}
+
+.section1 .section1_right .image1 {
+    width: 473px;
+    height: 572px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-20%, -55%);
+}
+
+.section1 .section1_right .p1 {
+    Width: 90px;
+    height: 30px;
+    background: rgba(222, 246, 250, 1);
+    color: rgba(94, 202, 185, 1);
+    position: absolute;
+    top: 4%;
+    left: 52%;
+    transform: translate(-90%, 10%);
+    font-size: 10px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 11px;
+    padding-top: 9px;
+}
+
+.section1 .section1_right .p2 {
+    Width: 90px;
+    height: 30px;
+    background: rgba(255, 245, 220, 1);
+    color: rgba(255, 133, 93, 1);
+    position: absolute;
+    top: 9%;
+    left: 82%;
+    font-size: 10px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 11px;
+    padding-top: 9px;
+}
+
+.section1 .section1_right .p3 {
+    Width: 128px;
+    height: 30px;
+    background: rgba(255, 245, 220, 1);
+    color: rgba(255, 133, 93, 1);
+    position: absolute;
+    top: 17%;
+    left: 82%;
+    font-size: 10px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 11px;
+    padding-top: 9px;
+}
+
+
+/* section2 */
+
+.section2 {
+    padding-bottom: 50px;
+}
+
+.section2 h1 {
+    font-style: normal;
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 59px;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.section2 .section2_part {
+    position: relative;
+    padding: 100px 0px;
+}
+
+.section2 .section2_part .trainer .card-avatar {
+    height: 116px;
+    width: 116px;
+    border: 1px solid #ffffff;
+    position: absolute;
+    background: #FFFFFF;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.6);
+    line-height: 116px;
+    top: -60px;
+    left: 20px;
+}
+
+.section2 .section2_part .trainer .card {
+    background: #ffffff;
+    width: 330px;
+    height: 360px;
+    border-radius: 20px;
+    margin-bottom: 80px;
+    box-shadow: 25px 25px 70px rgba(0, 0, 0, 0.25);
+    color: rgba(247, 136, 103, 1);
+    border: none;
+}
+
+.section2 .section2_part .trainer .card h5 {
+    font-style: normal;
+    font-weight: bold;
+    font-size: 22px;
+    line-height: 28px;
+    color: rgba(247, 136, 103, 1);
+    margin-top: 55px;
+    margin-bottom: 20px;
+}
+
+
+/* focus */
+
+.section2 .section2_part .trainer .card:focus {
+    background: rgba(247, 136, 103, 1);
+}
+
+.section2 .section2_part .trainer .card:focus h5 {
+    color: #ffffff;
+}
+
+.section2 .section2_part .trainer .card:focus p {
+    color: #ffffff;
+}
+
+.section2 .section2_part .calender .card:focus {
+    background: rgba(247, 136, 103, 1);
+}
+
+.section2 .section2_part .calender .card:focus h5 {
+    color: #ffffff;
+}
+
+.section2 .section2_part .calender .card:focus p {
+    color: #ffffff;
+}
+
+.section2 .section2_part .trainer .card p {
+    font-style: normal;
+    font-size: 16px;
+    line-height: 19px;
+    font-weight: 400;
+    color: rgba(247, 136, 103, 1);
+}
+
+.section2 .section2_part .calender .card-avatar {
+    height: 116px;
+    width: 116px;
+    position: absolute;
+    background: #F78867;
+    box-shadow: 0px 10px 18px rgba(0, 0, 0, 0.25);
+    line-height: 116px;
+    top: -60px;
+    left: 20px;
+}
+
+.section2 .section2_part .calender .card {
+    border-radius: 20px;
+    width: 330px;
+    height: 360px;
+    margin-bottom: 80px;
+    box-shadow: 25px 25px 70px rgba(0, 0, 0, 0.25);
+    border: none;
+}
+
+.section2 .section2_part .calender .card h5 {
+    font-style: normal;
+    font-weight: bold;
+    font-size: 22px;
+    line-height: 28px;
+    color: rgba(247, 136, 103, 1);
+    margin-top: 55px;
+    margin-bottom: 20px;
+}
+
+.section2 .section2_part .calender .card p {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: rgba(247, 136, 103, 1);
+}
+
+
+/* section3 */
+
+.section3 {
+    background: url('../img/Rectangle\ 11.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+    mix-blend-mode: multiply;
+}
+
+.section3 .section3_left .section3_h1 {
+    font-style: normal;
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 42px;
+    width: 447px;
+    height: 118px;
+    color: rgba(0, 0, 0, 0.7);
+    padding-left: 20px;
+}
+
+
+/* vertical timeline */
+
+@import url('https://fonts.googleapis.com/css?family=Roboto');
+.vertical_timeline {
+    padding: 20px 40px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+}
+
+.vertical_timeline ul {
+    position: relative;
+    list-style: none;
+    padding: 0;
+}
+
+.vertical_timeline ul:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #ddd;
+    width: 2px;
+    height: 100%;
+}
+
+.vertical_timeline ul li {
+    padding: 0px 0px 40px 30px;
+    position: relative;
+    font-family: Roboto;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    color: rgba(0, 0, 0, 0.3);
+}
+
+.vertical_timeline li i {
+    position: absolute;
+    left: -20px;
+    font-size: 12px;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    background-color: rgba(247, 136, 103, 1);
+    padding: 10px 10px;
+    top: 0px;
+    color: #ffffff;
+}
+
+.section3_right img {
+    margin-top: 100px;
+}
+
+
+/* section4 */
+
+.section4 {
+    background: url('../img/sidelines.png');
+    width: 100%;
+    height: auto;
+}
+
+.section4 .section4_first .card {
+    padding: 10px;
+    width: 540px;
+    height: 180px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    border: none;
+}
+
+.section4 .section4_first .card img {
+    width: 49px;
+    height: 69px;
+    margin-top: 45px;
+    margin-left: 40px;
+}
+
+.section4 .section4_first .card h5 {
+    position: absolute;
+    width: auto;
+    height: auto;
+    left: -50px;
+    top: 40px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.section4 .section4_first .card p {
+    position: absolute;
+    width: auto;
+    height: auto;
+    left: -50px;
+    top: 80px;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 21px;
+    color: rgba(0, 0, 0, 0.3);
+}
+
+.section4 .section4_second h1 {
+    padding-left: 80px;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 42px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.section4 .section4_first1 .card {
+    padding: 10px;
+    width: 540px;
+    height: 180px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    border: none;
+}
+
+.section4 .section4_first1 .card img {
+    width: 58px;
+    height: 54px;
+    margin-top: 55px;
+    margin-left: 40px;
+}
+
+.section4 .section4_first1 .card h5 {
+    position: absolute;
+    width: auto;
+    height: auto;
+    left: -50px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.section4 .section4_first1 .card p {
+    padding: 10px 10px 10px 0px;
+    position: absolute;
+    width: 341px;
+    height: 104px;
+    left: -50px;
+    top: 38%;
+    ;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 21px;
+    color: rgba(0, 0, 0, 0.3);
+}
+
+
+/* section5 */
+
+.section5 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.section5 h1 {
+    width: 1111px;
+    height: 177px;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 42px;
+    color: rgba(0, 0, 0, 0.7);
+    margin: 0px;
+    text-align: center;
+}
+
+.section5 .section5_p1 {
+    width: 1024px;
+    height: 112px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    padding-left: 25px;
+    color: rgba(0, 0, 0, 0.3);
+}
+
+.section5 .section5_p2 {
+    width: 1027px;
+    height: 56px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 28px;
+    text-align: center;
+    padding-left: 25px;
+    margin-right: 0px;
+    color: rgba(0, 0, 0, 0.3);
+}
+
+.section5 .btn {
+    width: 250px;
+    height: 70px;
+    margin-right: 0px;
+    border: none;
+    background: linear-gradient(92.2deg, #F78867 3.62%, #FFD64E 99.51%);
+    border-radius: 25px;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 33px;
+    /* identical to box height */
+    box-shadow: 10px 25px 40px hsla(46, 100%, 76%, 0.431);
+    text-align: center;
+    color: #FFFFFF;
+}
+
+
+/* section6 */
+
+.section6 {
+    padding-bottom: 60px;
+    padding-top: 70px;
+}
+
+.section6 .review_card_1 {
+    width: 240px;
+    height: 275px;
+    background: #FFFFFF;
+    box-shadow: 5px 10px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+    overflow: hidden;
+    margin: 20px;
+}
+
+.section6 .review_card_1 .reivews {
+    text-align: center;
+    margin-left: 55px;
+    padding-top: 40px;
+}
+
+.section6 .review_card_1 .reivews>img {
+    float: left;
+    text-align: center;
+}
+
+.section6 .review_card_1 .para {
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    text-align: center;
+    padding: 20px 15px 15px 15px;
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.section6 .review_card_1 .port {
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
+
+.section6 .review_card_1 .port .img1 {
+    width: 58px;
+    height: 58px;
+    margin-left: 40%;
+    position: sticky;
+}
+
+.section6 .review_card_1 .port .img2 {
+    width: 384px;
+    height: 166.68px;
+    margin-left: -20px;
+    margin-top: -50PX;
+}
+
+*/
+/* footer */
+
+
+/* footer */
+
+footer {
+    background-color: #000000;
+    font-family: 'Hind Vadodara', sans-serif;
+}
+
+footer .footer-upper h4 {
+    color: #FFD64E;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+footer .footer-upper .aboutus {
+    padding-bottom: 20px;
+}
+
+footer .footer-upper .aboutus h6 {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+footer .footer-upper .aboutus p {
+    font-size: 15px;
+}
+
+.footer .footer-upper .list li {
+    font-size: 14px;
+}
+
+footer .footer-upper ul {
+    list-style-type: none;
+}
+
+footer .footer-upper ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer .footer-upper {
+    color: #ffffff;
+}
+
+footer .bottom-text p {
+    padding: 0px 45px 0px 45px;
+}
+
+.bottom-footer p {
+    margin-bottom: 0px;
+}
+
+.bgcolor {
+    background-color: #000000;
+}

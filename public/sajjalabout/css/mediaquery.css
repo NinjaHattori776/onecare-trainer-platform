@@ -1,0 +1,375 @@
+                                                                                                                    @media only screen and (min-width: 240px) and (max-width: 480px) {
+                                                                                                                        /* Blog  Page */
+                                                                                                                        .blog {
+                                                                                                                            height: 1500px;
+                                                                                                                        }
+                                                                                                                        .blogdetail h1 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: inline-block;
+                                                                                                                        }
+                                                                                                                        .listicon {
+                                                                                                                            width: 100%;
+                                                                                                                        }
+                                                                                                                        .detail {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: -20px;
+                                                                                                                            display: inline-block;
+                                                                                                                        }
+                                                                                                                        .startp {
+                                                                                                                            padding-top: 20px;
+                                                                                                                            display: block;
+                                                                                                                            width: 100%;
+                                                                                                                            font-size: 15px;
+                                                                                                                        }
+                                                                                                                        .break {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        /* About Page */
+                                                                                                                        .outerboxes {
+                                                                                                                            height: 700px;
+                                                                                                                        }
+                                                                                                                        .aboutboxes h2 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .aboutparagraph p {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: -30px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn {
+                                                                                                                            margin-top: 400px;
+                                                                                                                            margin-bottom: -50px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn p {
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .confirm {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        /* Trainer Page */
+                                                                                                                        .trainersection {
+                                                                                                                            position: relative;
+                                                                                                                            top: 30px;
+                                                                                                                            margin-bottom: 470px;
+                                                                                                                        }
+                                                                                                                        .cardname {
+                                                                                                                            text-align: left;
+                                                                                                                            margin-left: -79px;
+                                                                                                                        }
+                                                                                                                        .citycenter {
+                                                                                                                            margin-left: 25px;
+                                                                                                                        }
+                                                                                                                        .cardstar {
+                                                                                                                            margin-left: -90px;
+                                                                                                                        }
+                                                                                                                        .iconspic {
+                                                                                                                            padding-top: 45px;
+                                                                                                                        }
+                                                                                                                        .smallheading {
+                                                                                                                            margin-top: -25px;
+                                                                                                                        }
+                                                                                                                        .smboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                        }
+                                                                                                                        .lgboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                        }
+                                                                                                                        .sidebox p {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    @media only screen and (min-width: 480px) and (max-width: 600px) {
+                                                                                                                        /* Blog  Page */
+                                                                                                                        .blog {
+                                                                                                                            height: 1400px;
+                                                                                                                        }
+                                                                                                                        .blogdetail h1 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: inline-block;
+                                                                                                                        }
+                                                                                                                        .listicon {
+                                                                                                                            width: 100%;
+                                                                                                                        }
+                                                                                                                        .detail {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: -20px;
+                                                                                                                            display: inline-block;
+                                                                                                                        }
+                                                                                                                        .startp {
+                                                                                                                            padding-top: 20px;
+                                                                                                                            display: block;
+                                                                                                                            width: 100%;
+                                                                                                                            font-size: 15px;
+                                                                                                                        }
+                                                                                                                        .break {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        /* About Page */
+                                                                                                                        .outerboxes {
+                                                                                                                            height: 700px;
+                                                                                                                        }
+                                                                                                                        .aboutboxes h2 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .aboutparagraph p {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: -30px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn {
+                                                                                                                            margin-top: 400px;
+                                                                                                                            margin-bottom: -50px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn p {
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .confirm {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        /* Trainer Page */
+                                                                                                                        .trainersection {
+                                                                                                                            position: relative;
+                                                                                                                            top: 30px;
+                                                                                                                            margin-bottom: 470px;
+                                                                                                                        }
+                                                                                                                        .cardname {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .citycenter {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .cardlast {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .cardstar {
+                                                                                                                            margin-left: -90px;
+                                                                                                                        }
+                                                                                                                        .iconspic {
+                                                                                                                            padding-top: 15px;
+                                                                                                                        }
+                                                                                                                        .smallheading {
+                                                                                                                            margin-top: -25px;
+                                                                                                                        }
+                                                                                                                        .smboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                        }
+                                                                                                                        .lgboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                        }
+                                                                                                                        .sidebox p {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    @media only screen and (min-width: 600px) and (max-width: 768px) {
+                                                                                                                        /* Blog  Page */
+                                                                                                                        .blog {
+                                                                                                                            height: 1280px;
+                                                                                                                        }
+                                                                                                                        .blogdetail h1 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: inline-block;
+                                                                                                                        }
+                                                                                                                        .listicon {
+                                                                                                                            width: 100%;
+                                                                                                                        }
+                                                                                                                        .detail {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: -20px;
+                                                                                                                            display: inline-block;
+                                                                                                                        }
+                                                                                                                        .startp {
+                                                                                                                            padding-top: 30px;
+                                                                                                                            display: block;
+                                                                                                                            width: 100%;
+                                                                                                                            font-size: 15px;
+                                                                                                                        }
+                                                                                                                        .break {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        /* About Page */
+                                                                                                                        .outerboxes {
+                                                                                                                            height: 700px;
+                                                                                                                        }
+                                                                                                                        .aboutboxes h2 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .aboutparagraph p {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: -30px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn {
+                                                                                                                            margin-top: 400px;
+                                                                                                                            margin-bottom: -70px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn p {
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .confirm {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        /* Trainer Page */
+                                                                                                                        .trainersection {
+                                                                                                                            position: relative;
+                                                                                                                            top: 30px;
+                                                                                                                            margin-bottom: 470px;
+                                                                                                                        }
+                                                                                                                        .cardname {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .citycenter {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .cardlast {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .cardstar {
+                                                                                                                            margin-left: -90px;
+                                                                                                                        }
+                                                                                                                        .iconspic {
+                                                                                                                            padding-top: -10px;
+                                                                                                                        }
+                                                                                                                        .smallheading {
+                                                                                                                            margin-top: -25px;
+                                                                                                                        }
+                                                                                                                        .smboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                        }
+                                                                                                                        .lgboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                        }
+                                                                                                                        .sidebox p {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    @media only screen and (min-width: 768px) and (max-width: 992px) {
+                                                                                                                        /* Blog  Page */
+                                                                                                                        .blog {
+                                                                                                                            height: 900px;
+                                                                                                                        }
+                                                                                                                        .blogdetail h1 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: inline-block;
+                                                                                                                        }
+                                                                                                                        .listicon {
+                                                                                                                            width: 100%;
+                                                                                                                        }
+                                                                                                                        .detail {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: 6px;
+                                                                                                                        }
+                                                                                                                        .startp {
+                                                                                                                            padding-top: 30px;
+                                                                                                                            display: block;
+                                                                                                                            width: 100%;
+                                                                                                                            font-size: 15px;
+                                                                                                                        }
+                                                                                                                        .break {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        .imagepic img {
+                                                                                                                            height: 440px;
+                                                                                                                        }
+                                                                                                                        /* About Page */
+                                                                                                                        .outerboxes {
+                                                                                                                            height: 700px;
+                                                                                                                        }
+                                                                                                                        .aboutboxes h2 {
+                                                                                                                            font-size: 30px;
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .aboutparagraph p {
+                                                                                                                            margin-left: 20px;
+                                                                                                                            margin-top: -30px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn {
+                                                                                                                            margin-top: 400px;
+                                                                                                                            margin-bottom: -50px;
+                                                                                                                        }
+                                                                                                                        .aboutlastbtn p {
+                                                                                                                            display: block;
+                                                                                                                        }
+                                                                                                                        .confirm {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        /* Trainer Page */
+                                                                                                                        .trainersection {
+                                                                                                                            position: relative;
+                                                                                                                            top: 30px;
+                                                                                                                            margin-bottom: 470px;
+                                                                                                                        }
+                                                                                                                        .cardname {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .citycenter {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .cardlast {
+                                                                                                                            text-align: center;
+                                                                                                                        }
+                                                                                                                        .cardstar {
+                                                                                                                            margin-left: -20px;
+                                                                                                                        }
+                                                                                                                        .iconspic {
+                                                                                                                            margin-top: -350px;
+                                                                                                                        }
+                                                                                                                        .smallheading {
+                                                                                                                            margin-top: -25px;
+                                                                                                                        }
+                                                                                                                        .smboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                            width: 100%;
+                                                                                                                            height: 190px;
+                                                                                                                        }
+                                                                                                                        .lgboxstr {
+                                                                                                                            margin-bottom: 20px;
+                                                                                                                        }
+                                                                                                                        .sidebox p {
+                                                                                                                            display: none;
+                                                                                                                        }
+                                                                                                                        .boxstrimg img {
+                                                                                                                            margin-left: -10px;
+                                                                                                                        }
+                                                                                                                        .profile img {
+                                                                                                                            margin-left: -30px;
+                                                                                                                        }
+                                                                                                                        .smallpara {
+                                                                                                                            margin-top: -10px;
+                                                                                                                        }
+                                                                                                                    }
+                                                                                                                }
+                                                                                                                @media only screen and (min-width: 992px) and (max-width: 1200px) {
+                                                                                                                    /* Blog  Page */
+                                                                                                                    
+                                                                                                                    .startp {
+                                                                                                                        padding-top: 30px;
+                                                                                                                        display: block;
+                                                                                                                        width: 100%;
+                                                                                                                        font-size: 15px;
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    .break {
+                                                                                                                        display: none;
+                                                                                                                    }
+                                                                                                                    /* About Page */
+                                                                                                                    
+                                                                                                                    .aboutboxes h2 {
+                                                                                                                        font-size: 30px;
+                                                                                                                        display: block;
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    .aboutlastbtn {
+                                                                                                                        margin-top: 400px;
+                                                                                                                        margin-bottom: -50px;
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    .aboutlastbtn p {
+                                                                                                                        display: block;
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    .confirm {
+                                                                                                                        display: none;
+                                                                                                                    }

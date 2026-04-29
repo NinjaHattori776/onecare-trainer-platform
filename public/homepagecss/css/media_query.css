@@ -1,0 +1,1489 @@
+/* iphone x,5,6,se sizes from 240 to 350  */
+@media only screen and (min-width:240px ) and (max-width:350px) {   
+    .section6{
+        display: none;
+      }
+      .section1{
+        height: 1150px;
+      
+      }
+      .section1 .section1_p {
+        padding-top: 20px;
+        padding-bottom: 130px;
+        line-height: 17px;
+    }
+      .section1 .section1_left{
+        padding-top: 20px;
+        padding-left: 20px;
+        padding-bottom: 20px;
+      
+     }
+      .section1 .section1_left span{
+        font-size: 15px;
+    
+    
+    }
+      .section1 .section1_left h1{
+        font-size: 50px;
+        line-height: 58px;
+    }
+    .section1 .section1_left p{
+      font-size: 18px;
+      line-height: 21px;
+     margin-bottom: 0px;
+      width: auto;
+      height: auto;
+    }
+    .section1 .section1_left h2{
+      font-size: 30px;
+    }
+    .section1 .section1_left .btu{
+      width: 200px;
+      height: 60px;
+    }
+    .section1 .section1_right .card1{
+      Width: 280px;
+      height: 150px;
+      top: 350px;
+      left: 7%;
+      
+    }
+    
+    .section1 .section1_right .card1 h2{
+      font-size: 18px;
+        line-height: 23px;
+    }
+    
+    
+    .section1 .section1_right .card1 span{
+      font-size: 11px;
+      line-height: 14px;
+    }
+    /* card 2 */
+    .section1 .section1_right .card2{
+      Width: 280px;
+      height: 150px;
+      left: 7%;
+      top: 520px;
+    }
+    .section1 .section1_right .card2 h2{
+      font-size: 18px;
+      line-height: 23px;
+    }
+    
+    .section1 .section1_right .card2 span{
+      font-size: 11px;
+      line-height: 14px;
+    }
+    
+    .section1 .section1_right .image1{
+      width: 279px;
+      height: 332px;
+      left: 20%;
+      top: 170px;
+     
+    }
+    .section1 .section1_right .p1{
+      Width: 70px;
+    height: 20px;
+    line-height: 5px;
+    font-size: 7px;
+    left: 25%;
+    top: 30px;
+    }
+    .section1 .section1_right .p2{
+      Width: 70px;
+    height: 20px;
+    line-height: 5px;
+    font-size: 7px;
+    left: 71%;
+    top: 50px;
+    }
+    
+    .section1 .section1_right .p3{
+      Width: 88px;
+      height: 20px;
+      
+    line-height: 5px;
+    font-size: 7px;
+    top: 76px;
+    left: 71%;
+    
+    }
+    /* section2 */
+.section2{
+    padding-bottom: 50px;
+  }
+  
+  .section2 .section2_part{
+    position: relative;
+    padding: 20px 0px;
+  }
+  /* section3 */
+.section3_h1{
+  text-align: center; 
+font-style: normal;
+font-weight: bold;
+font-size: 50px;
+line-height: 59px;
+
+color: rgba(0, 0, 0, 0.7);
+
+}
+
+/* section4 cards */
+.section4 .section4_second h1{
+    padding: 0px;
+    text-align: center;
+  }
+  
+  
+  .section4 .section4_first .card{
+    padding: 10px;
+    width: auto;
+    height: 190px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+    .section4 .section4_first .card img{
+        width: 58px;
+        height: 68px;
+        margin-top: 35px;
+        margin-left: 15px;
+    }
+    .section4 .section4_first .card h5{
+    
+        position: absolute;
+        width: auto;
+        height: auto;
+        left: 100px;
+        top: -70px;;
+        
+    
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        
+        color: rgba(0, 0, 0, 0.7);
+        
+    
+    }
+    .section4 .section4_first .card p{
+        padding: 10px 10px 10px 0px;
+        position: absolute;
+        width: auto;
+        left:100px;
+         top: -50px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 14px;
+        
+        color: rgba(0, 0, 0, 0.3);
+        
+    
+    }
+
+
+/* .sectio4_first1 */
+
+.section4 .section4_first1 .card{
+    padding: 10px;
+    width: auto;
+    height: 200px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+    .section4 .section4_first1 .card img{
+        width: 58px;
+        height: 68px;
+        margin-top: 35px;
+        margin-left: 15px;
+    }
+    .section4 .section4_first1 .card h5{
+    
+        position: absolute;
+        width: auto;
+        height: auto;
+        left: 100px;
+        top: -95px;;
+        
+    
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 20px;
+        
+        color: rgba(0, 0, 0, 0.7);
+        
+    
+    }
+    .section4 .section4_first1 .card p{
+        padding: 15px 10px 10px 0px;
+        position: absolute;
+        width: auto;
+        left:100px;
+         top: -70px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 14px;
+        
+        color: rgba(0, 0, 0, 0.3);
+        
+    
+    }
+    
+  /* section5 */
+.section5 h1{
+    width: auto;
+    font-size: 25px;
+    line-height: 29px;
+    height: auto;
+  }
+  .break{
+    display: none;
+}
+  .section5 .section5_p1{
+  width: auto;
+    font-size: 15px;
+  line-height: 24px;
+  margin-top: 10px;
+  }
+  .section5 .section5_p2{ 
+    width: auto;
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 90px;
+   
+  }
+  .section5 .btn{
+    width: 160px;
+    height: 60px;
+    font-size: 12px;
+    border-radius: 14px;
+    margin-top: 60px;
+  }
+  
+  
+
+}
+
+/* from 350 to 480 */
+@media only screen and (min-width:350px ) and (max-width:480px) {
+    .section6{
+        display: none;
+      }
+      .section1{
+        height: 1150px;
+      
+      }
+      .section1 .section1_p {
+        padding-top: 20px;
+        padding-bottom: 130px;
+        line-height: 17px;
+    }
+      .section1 .section1_left{
+        padding-top: 20px;
+        padding-left: 20px;
+        padding-bottom: 20px;
+      
+     }
+      .section1 .section1_left span{
+        font-size: 15px;
+    
+    
+    }
+      .section1 .section1_left h1{
+        font-size: 50px;
+        line-height: 58px;
+    }
+    .section1 .section1_left p{
+      font-size: 18px;
+      line-height: 21px;
+     margin-bottom: 0px;
+      width: auto;
+      height: auto;
+    }
+    .section1 .section1_left h2{
+      font-size: 30px;
+    }
+    .section1 .section1_left .btu{
+      width: 200px;
+      height: 60px;
+    }
+    .section1 .section1_right .card1{
+      Width: 280px;
+      height: 150px;
+      top: 350px;
+      left: 13%;
+      
+    }
+    
+    .section1 .section1_right .card1 h2{
+      font-size: 18px;
+        line-height: 23px;
+    }
+    
+    
+    .section1 .section1_right .card1 span{
+      font-size: 11px;
+      line-height: 14px;
+    }
+    /* card 2 */
+    .section1 .section1_right .card2{
+      Width: 280px;
+      height: 150px;
+      left: 13%;
+      top: 520px;
+    }
+    .section1 .section1_right .card2 h2{
+      font-size: 18px;
+      line-height: 23px;
+    }
+    
+    .section1 .section1_right .card2 span{
+      font-size: 11px;
+      line-height: 14px;
+    }
+    
+    .section1 .section1_right .image1{
+      width: 279px;
+      height: 332px;
+      left: 20%;
+      top: 170px;
+     
+    }
+    .section1 .section1_right .p1{
+      Width: 70px;
+    height: 20px;
+    line-height: 5px;
+    font-size: 7px;
+    left: 23%;
+    top: 30px;
+    }
+    .section1 .section1_right .p2{
+      Width: 70px;
+    height: 20px;
+    line-height: 5px;
+    font-size: 7px;
+    left: 65%;
+    top: 50px;
+    }
+    
+    .section1 .section1_right .p3{
+      Width: 88px;
+      height: 20px;
+      
+    line-height: 5px;
+    font-size: 7px;
+    top: 76px;
+    left: 65%;
+    
+    }
+    /* section2 */
+.section2{
+    padding-bottom: 50px;
+  }
+  
+  .section2 .section2_part{
+    position: relative;
+    padding: 20px 0px;
+  }
+  /* section3 */
+.section3_h1{
+  text-align: center; 
+font-style: normal;
+font-weight: bold;
+font-size: 50px;
+line-height: 59px;
+
+color: rgba(0, 0, 0, 0.7);
+
+}
+
+/* section4 cards */
+.section4 .section4_second h1{
+    padding: 0px;
+    text-align: center;
+  }
+  
+  
+  .section4 .section4_first .card{
+    padding: 10px;
+    width: auto;
+    height: 170px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+    .section4 .section4_first .card img{
+        width: 58px;
+        height: 68px;
+        margin-top: 35px;
+        margin-left: 15px;
+    }
+    .section4 .section4_first .card h5{
+    
+        position: absolute;
+        width: auto;
+        height: auto;
+        left: 100px;
+        top: -70px;;
+        
+    
+        font-style: normal;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 24px;
+        
+        color: rgba(0, 0, 0, 0.7);
+        
+    
+    }
+    .section4 .section4_first .card p{
+        padding: 10px 10px 10px 0px;
+        position: absolute;
+        width: auto;
+        left:100px;
+         top: -50px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 14px;
+        
+        color: rgba(0, 0, 0, 0.3);
+        
+    
+    }
+
+
+/* .sectio4_first1 */
+
+.section4 .section4_first1 .card{
+    padding: 10px;
+    width: auto;
+    height: 170px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+    .section4 .section4_first1 .card img{
+        width: 58px;
+        height: 68px;
+        margin-top: 35px;
+        margin-left: 15px;
+    }
+    .section4 .section4_first1 .card h5{
+    
+        position: absolute;
+        width: auto;
+        height: auto;
+        left: 100px;
+        top: -90px;;
+        
+    
+        font-style: normal;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        
+        color: rgba(0, 0, 0, 0.7);
+        
+    
+    }
+    .section4 .section4_first1 .card p{
+        padding: 10px 10px 10px 0px;
+        position: absolute;
+        width: auto;
+        left:100px;
+         top: -70px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 14px;
+        
+        color: rgba(0, 0, 0, 0.3);
+        
+    
+    }
+    
+  /* section5 */
+.section5 h1{
+    width: auto;
+    font-size: 25px;
+    line-height: 29px;
+    height: auto;
+  }
+  .break{
+    display: none;
+}
+  .section5 .section5_p1{
+  width: auto;
+    font-size: 15px;
+  line-height: 24px;
+  margin-top: 10px;
+  }
+  .section5 .section5_p2{ 
+    width: auto;
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 90px;
+   
+  }
+  .section5 .btn{
+    width: 160px;
+    height: 60px;
+    font-size: 12px;
+    border-radius: 14px;
+    margin-top: 40px;
+  }
+  
+  
+
+}
+
+/* from 480 to 600px */
+@media only screen and (min-width:480px ) and (max-width:600px) {
+
+        .section6{
+          display: none;
+        }
+        .section1{
+          height: 1000px;
+        
+        }
+        .section1 .section1_p {
+            padding-top: 20px;
+            padding-bottom: 130px;
+            line-height: 17px;
+        }
+        .section1 .section1_left{
+          padding-top: 20px;
+          padding-left: 20px;
+          padding-bottom: 0px;
+        
+       }
+        .section1 .section1_left span{
+          font-size: 15px;
+      
+      
+      }
+        .section1 .section1_left h1{
+          font-size: 50px;
+          line-height: 58px;
+      }
+      .section1 .section1_left p{
+        font-size: 18px;
+        line-height: 21px;
+       margin-bottom: 0px;
+        width: auto;
+        height: auto;
+      }
+      .section1 .section1_left h2{
+        font-size: 30px;
+      }
+      .section1 .section1_left .btu{
+        width: 180px;
+        height: 57px;
+      }
+      
+    .section1 .section1_right .card1{
+        Width: 280px;
+        height: 150px;
+        top: 350px;
+        left: 27%;
+        
+      }
+      
+      .section1 .section1_right .card1 h2{
+        font-size: 18px;
+          line-height: 23px;
+      }
+      
+      
+      .section1 .section1_right .card1 span{
+        font-size: 11px;
+        line-height: 14px;
+      }
+      /* card 2 */
+      .section1 .section1_right .card2{
+        Width: 280px;
+        height: 150px;
+        left: 27%;
+        top: 520px;
+      }
+      .section1 .section1_right .card2 h2{
+        font-size: 18px;
+        line-height: 23px;
+      }
+      
+      .section1 .section1_right .card2 span{
+        font-size: 11px;
+        line-height: 14px;
+      }
+      
+      .section1 .section1_right .image1{
+        width: 279px;
+        height: 332px;
+        left: 36%;
+        top: 170px;
+       
+      }
+      .section1 .section1_right .p1{
+        Width: 70px;
+      height: 20px;
+      line-height: 5px;
+      font-size: 7px;
+      left: 34%;
+      top: 30px;
+      }
+      .section1 .section1_right .p2{
+        Width: 70px;
+      height: 20px;
+      line-height: 5px;
+      font-size: 7px;
+      left: 71%;
+      top: 60px;
+      }
+      
+      .section1 .section1_right .p3{
+        Width: 88px;
+        height: 20px;
+        
+      line-height: 5px;
+      font-size: 7px;
+      top: 86px;
+      left: 71%;
+      
+      }
+      /* section2 */
+      .section2{
+        padding-bottom: 50px;
+      }
+      
+      .section2 .section2_part{
+        position: relative;
+        padding: 20px 0px;
+      }
+      /* section3 */
+      .section3_h1{
+        text-align: center; 
+      font-style: normal;
+      font-weight: bold;
+      font-size: 50px;
+      line-height: 59px;
+      
+      color: rgba(0, 0, 0, 0.7);
+      
+      }
+      /* section5 */
+     
+      .section5 h1{
+        width: auto;
+        font-size: 27px;
+        line-height: 29px;
+        height: auto;
+      }
+      .break{
+          display: none;
+      }
+      .section5 .section5_p1{
+      width: auto;
+        font-size: 15px;
+      line-height: 24px;
+      margin-top: 10px;
+      }
+      .section5 .section5_p2{ 
+        width: auto;
+        font-size: 15px;
+        line-height: 24px;
+        margin-top: 20px;
+       
+      }
+      .section5 .btn{
+        width: 160px;
+        height: 60px;
+        font-size: 12px;
+        border-radius: 14px;
+        margin-top: 40px;
+      }
+      /* section4 cards */
+      .section4 .section4_second h1{
+        padding: 0px;
+        text-align: center;
+      }
+      
+      
+      .section4 .section4_first .card{
+        padding: 10px;
+        width: auto;
+        height: 170px;
+        background: #FFFFFF;
+        box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+        border-radius: 20px;
+        }
+        .section4 .section4_first .card img{
+            width: 58px;
+            height: 68px;
+            margin-top: 35px;
+            margin-left: 15px;
+        }
+        .section4 .section4_first .card h5{
+        
+            position: absolute;
+            width: auto;
+            height: auto;
+            left: 100px;
+            top: -70px;;
+            
+        
+            font-style: normal;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 24px;
+            
+            color: rgba(0, 0, 0, 0.7);
+            
+        
+        }
+        .section4 .section4_first .card p{
+            padding: 10px 10px 10px 0px;
+            position: absolute;
+            width: auto;
+            left:100px;
+             top: -50px;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 14px;
+            line-height: 14px;
+            
+            color: rgba(0, 0, 0, 0.3);
+            
+        
+        }
+        
+      /* .sectio4_first1 */
+      
+      .section4 .section4_first1 .card{
+        padding: 10px;
+        width: auto;
+        height: 170px;
+        background: #FFFFFF;
+        box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+        border-radius: 20px;
+        }
+        .section4 .section4_first1 .card img{
+            width: 58px;
+            height: 68px;
+            margin-top: 35px;
+            margin-left: 15px;
+        }
+        .section4 .section4_first1 .card h5{
+        
+            position: absolute;
+            width: auto;
+            height: auto;
+            left: 100px;
+            top: -90px;;
+            
+        
+            font-style: normal;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 28px;
+            
+            color: rgba(0, 0, 0, 0.7);
+            
+        
+        }
+        .section4 .section4_first1 .card p{
+            padding: 10px 10px 10px 0px;
+            position: absolute;
+            width: auto;
+            left:100px;
+             top: -70px;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 14px;
+            line-height: 14px;
+            
+            color: rgba(0, 0, 0, 0.3);
+            
+        
+        }
+        
+      
+      
+      
+      
+      
+      
+      
+      }
+
+
+@media only screen and (min-width:600px ) and (max-width:768px) {
+    
+    .section6{
+        display: none;
+      }
+      .section1{
+        height: 1150px;
+      
+      }
+      .section1 .section1_p {
+        padding-top: 20px;
+        padding-bottom: 130px;
+        line-height: 17px;
+    }
+      .section1 .section1_left{
+        padding-top: 20px;
+        padding-left: 20px;
+        padding-bottom: 0px;
+      
+     }
+      .section1 .section1_left span{
+        font-size: 15px;
+    
+    
+    }
+      .section1 .section1_left h1{
+        font-size: 50px;
+        line-height: 58px;
+    }
+    .section1 .section1_left p{
+      font-size: 18px;
+      line-height: 21px;
+     margin-bottom: 0px;
+      width: auto;
+      height: auto;
+    }
+    .section1 .section1_left h2{
+      font-size: 30px;
+    }
+    .section1 .section1_left .btu{
+      width: 200px;
+      height: 60px;
+    }
+    
+    .section1 .section1_right .card1{
+        Width: 280px;
+        height: 150px;
+        top: 350px;
+        left: 30%;
+        
+      }
+      
+      .section1 .section1_right .card1 h2{
+        font-size: 18px;
+          line-height: 23px;
+      }
+      
+      
+      .section1 .section1_right .card1 span{
+        font-size: 11px;
+        line-height: 14px;
+      }
+      /* card 2 */
+      .section1 .section1_right .card2{
+        Width: 280px;
+        height: 150px;
+        left: 30%;
+        top: 520px;
+      }
+      .section1 .section1_right .card2 h2{
+        font-size: 18px;
+        line-height: 23px;
+      }
+      
+      .section1 .section1_right .card2 span{
+        font-size: 11px;
+        line-height: 14px;
+      }
+      
+      .section1 .section1_right .image1{
+        width: 279px;
+        height: 332px;
+        left: 38%;
+        top: 170px;
+       
+      }
+      .section1 .section1_right .p1{
+        Width: 70px;
+      height: 20px;
+      line-height: 5px;
+      font-size: 7px;
+      left: 35%;
+      top: 30px;
+      }
+      .section1 .section1_right .p2{
+        Width: 70px;
+      height: 20px;
+      line-height: 5px;
+      font-size: 7px;
+      left: 68%;
+      top: 70px;
+      }
+      
+      .section1 .section1_right .p3{
+        Width: 88px;
+        height: 20px;
+        
+      line-height: 5px;
+      font-size: 7px;
+      top: 96px;
+      left: 68%;
+      
+      }
+    /* section2 */
+    .section2{
+      padding-bottom: 50px;
+    }
+    
+    .section2 .section2_part{
+      position: relative;
+      padding: 20px 0px;
+    }
+    /* section3 */
+    .section3_h1{
+      text-align: center; 
+    font-style: normal;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 59px;
+    
+    color: rgba(0, 0, 0, 0.7);
+    
+    }
+    /* section5 */
+    .section5 h1{
+      width: auto;
+      font-size: 25px;
+      line-height: 29px;
+      height: auto;
+    }
+    .section5 .section5_p1{
+    width: auto;
+      font-size: 15px;
+    line-height: 24px;
+    margin-top: 10px;
+    }
+    .section5 .section5_p2{ 
+      width: auto;
+      font-size: 15px;
+      line-height: 24px;
+      margin-top: 20px;
+     
+    }
+    .section5 .btn{
+      width: 160px;
+      height: 60px;
+      font-size: 12px;
+      border-radius: 14px;
+      margin-top: 40px;
+    }
+    /* section4 cards */
+    .section4 .section4_second h1{
+      padding: 0px;
+      text-align: center;
+    }
+    
+    
+    .section4 .section4_first .card{
+      padding: 10px;
+      width: auto;
+      height: 170px;
+      background: #FFFFFF;
+      box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+      border-radius: 20px;
+      }
+      .section4 .section4_first .card img{
+          width: 58px;
+          height: 68px;
+          margin-top: 35px;
+          margin-left: 15px;
+      }
+      .section4 .section4_first .card h5{
+      
+          position: absolute;
+          width: auto;
+          height: auto;
+          left: -60px;
+          
+          
+      
+          font-style: normal;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 24px;
+          
+          color: rgba(0, 0, 0, 0.7);
+          
+      
+      }
+      .section4 .section4_first .card p{
+          padding: 10px 10px 10px 0px;
+          position: absolute;
+          width: auto;
+          left:-60px;
+           top: 60px;
+          font-style: normal;
+          font-weight: normal;
+          font-size: 14px;
+          line-height: 14px;
+          
+          color: rgba(0, 0, 0, 0.3);
+          
+      
+      }
+      
+    /* .sectio4_first1 */
+    
+    .section4 .section4_first1 .card{
+      padding: 10px;
+      width: auto;
+      height: 150px;
+      background: #FFFFFF;
+      box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+      border-radius: 20px;
+      }
+      .section4 .section4_first1 .card img{
+          width: 58px;
+          height: 68px;
+          margin-top: 35px;
+          margin-left: 15px;
+      }
+      .section4 .section4_first1 .card h5{
+      
+          position: absolute;
+          width: auto;
+          height: auto;
+          left: 100px;
+          top: -90px;;
+          
+      
+          font-style: normal;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 28px;
+          
+          color: rgba(0, 0, 0, 0.7);
+          
+      
+      }
+      .section4 .section4_first1 .card p{
+          padding: 10px 10px 10px 0px;
+          position: absolute;
+          width: auto;
+          left:100px;
+           top: -70px;
+          font-style: normal;
+          font-weight: normal;
+          font-size: 14px;
+          line-height: 14px;
+          
+          color: rgba(0, 0, 0, 0.3);
+          
+      
+      }
+      
+    
+    
+    
+    
+    
+    
+    
+     
+}
+
+@media only screen and (min-width:768px ) and (max-width:992px) {
+    .section1{
+        height: auto;
+  
+      }
+      .section1 .section1_p{
+        padding-top: 1px;
+      }
+      .section1 .section1_left span{
+        font-size: 12px;
+    
+    
+    }
+      .section1 .section1_left h1{
+        font-size: 30px;
+        line-height: 28px;
+    }
+    .section1 .section1_left p{
+     font-size:14px;
+     margin-bottom: 0px;
+      width: 250px;
+      height: 150px;
+    }
+    .section1 .section1_left h2{
+      font-size: 20px;
+    }
+    .section1 .section1_left .btu{
+      width: 140px;
+      height: 35px;
+      font-size: 15px;
+      border-radius: 10px;
+    }
+  
+    /* right */
+  
+    .section1 .section1_right .card1{
+      Width: 180px;
+      height: 80px;
+      left: 12%;
+    }
+  
+    .section1 .section1_right .card1 h2{
+      color: rgba(255, 255, 255 );
+      font-size: 12px;
+      line-height: 13px;
+    }
+    .section1 .section1_right .card1 .arrow{
+      
+      height: 20px;
+  }
+  .section1 .section1_right .card1 .avatar{
+      position: absolute;
+      height: 35px;
+      width: 35px; 
+  }
+  .section1 .section1_right .card1 span{
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 10px;
+  }
+  /* card 2 */
+    .section1 .section1_right .card2{
+    Width: 180px;
+      height: 80px;
+      left: 15%;
+      top: 55%;
+    }
+    .section1 .section1_right .card2 h2{
+      color:  rgba(0, 0, 0, 0.7);
+      font-size: 12px;
+      line-height: 13px;
+    }
+    .section1 .section1_right .card2 .arrow{
+      
+      height: 20px;
+  }
+    .section1 .section1_right .card2 .avatar{
+    
+      height: 35px;
+      width: 35px; 
+  }
+  .section1 .section1_right .card2 span{
+    
+    font-size: 10px;
+  }
+  
+    .section1 .section1_right .image1{
+      width: 269px;
+      height: 322px;
+      left: 50.5%;
+      top: 40%;
+     
+    }
+    .section1 .section1_right .p1{
+      Width: 80px;
+  height: 20px;
+  line-height: 5px;
+  font-size: 7px;
+  left: 50%;
+  top:20px;
+    }
+    .section1 .section1_right .p2{
+      Width: 70px;
+  height: 20px;
+  line-height: 5px;
+  font-size: 7px;
+  left: 82%;
+  top: 15%;
+    }
+  
+    .section1 .section1_right .p3{
+      Width: 88px;
+      height: 20px;
+      
+  line-height: 5px;
+  font-size: 7px;
+  top: 23%;
+  left: 82%;
+  
+    }
+  
+  
+  
+  
+    /* section5 */
+    .section5 h1{
+      width: auto;
+      font-size: 30px;
+      line-height: 49px;
+      margin-bottom: 30px;
+    }
+    .section5 .section5_p1{
+      width: auto;
+      font-size: 20px;
+  line-height: 28px;
+    }
+    .section5 .section5_p2{ 
+      width: auto;
+      font-size: 20px;
+      line-height: 28px;
+      margin-top: 20px;
+      height:70px ;
+    }
+    .section5 .btn{
+   
+    }
+  
+  
+  /* section4 */
+  
+  
+  .section4 .section4_first .card{
+    padding: 10px;
+    width: auto;
+    height: 170px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+  
+    .section4 .section4_first .card h5{
+      
+        position: absolute;
+        width: auto;
+        height: auto;
+        left: -60px;
+        font-style: normal;
+        font-weight: 500;
+        font-size:20px;
+        line-height: 24px; 
+        color: rgba(0, 0, 0, 0.7);
+    }
+    .section4 .section4_first .card p{
+        padding: 10px 10px 10px 0px;
+        position: absolute;
+        width: auto;
+        left:-60px;
+         top: 60px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 17px;
+        line-height: 17px;  
+        color: rgba(0, 0, 0, 0.3);
+    }
+    
+  /* .sectio4_first1 */
+  
+  .section4 .section4_first1 .card{
+    padding: 10px;
+    width: auto;
+    height: 170px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+
+    .section4 .section4_first1 .card h5{
+      
+        position: absolute;
+        width: auto;
+        height: auto;
+        left: -60px;
+        top: 20px;;
+        
+    
+        font-style: normal;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 28px;
+        
+        color: rgba(0, 0, 0, 0.7);
+        
+    
+    }
+    .section4 .section4_first1 .card p{
+        padding: 10px 10px 10px 0px;
+        position: absolute;
+        width: auto;
+        left:-60px;
+         top: 40px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 17px;
+        line-height: 16px;
+        
+        color: rgba(0, 0, 0, 0.3);
+        
+    
+    }
+   
+    
+  
+    
+}
+@media only screen and (min-width:992px ) and (max-width:1200px) {
+    
+    .section1{
+        height: auto;
+  
+      }
+      .section1 .section1_p{
+        padding-top: 80px;
+      }
+      .section1 .section1_left span{
+        font-size: 13px;
+    
+    
+    }
+      .section1 .section1_left h1{
+        font-size: 44px;
+        line-height: 48px;
+    }
+    .section1 .section1_left p{
+     font-size:16px;
+     margin-bottom: 0px;
+     width: 390px;
+      height: 106px;
+    }
+    .section1 .section1_left h2{
+      font-size: 25px;
+    }
+    .section1 .section1_left .btu{
+      width: 190px;
+      height: 55px;
+    }
+  
+    /* right */
+  
+    .section1 .section1_right .card1{
+      Width: 220px;
+      height: 100px;
+      left: 18%;
+    }
+  
+    .section1 .section1_right .card1 h2{
+      color: rgba(255, 255, 255 );
+      font-size: 13px;
+      line-height: 16px;
+    }
+    .section1 .section1_right .card2{
+      Width: 220px;
+      height: 100px;
+      left: 22%;
+      top: 48%;
+    }
+    .section1 .section1_right .card2 h2{
+      color:  rgba(0, 0, 0, 0.7);
+      font-size: 13px;
+      line-height: 16px;
+    }
+  
+    .section1 .section1_right .image1{
+      width: 379px;
+      height: 472px;
+      left: 53.5%;
+     
+    }
+    .section1 .section1_right .p1{
+      Width: 80px;
+  height: 20px;
+  line-height: 5px;
+  font-size: 7px;
+  left: 56%;
+    }
+    .section1 .section1_right .p2{
+      Width: 70px;
+  height: 20px;
+  line-height: 5px;
+  font-size: 7px;
+  left: 84%;
+  top: 15%;
+    }
+  
+    .section1 .section1_right .p3{
+      Width: 88px;
+      height: 20px;
+      
+  line-height: 5px;
+  font-size: 7px;
+  top: 23%;
+  left: 84%;
+  
+    }
+  
+  
+  /* section4 */
+  
+  
+  .section4 .section4_first .card{
+    padding: 10px;
+    width: auto;
+    height: 170px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+    .section4 .section4_first .card p{
+        left:-28px;
+    }
+    
+    .section4 .section4_first .card h5{
+        left:-28px;
+    }
+  /* .sectio4_first1 */
+  .break{
+      display: none;
+  }
+  .section4 .section4_first1 .card{
+    padding: 10px;
+    width: auto;
+    height: 170px;
+    background: #FFFFFF;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    }
+   
+    .section4 .section4_first1 .card p{
+        left:-28px;
+    }
+    
+    .section4 .section4_first1 .card h5{
+        left:-28px;
+    }
+  
+    /* section5 */
+    .section5 h1{
+      width: auto;
+      font-size: 47px;
+      line-height: 49px;
+      margin-bottom: 30px;
+    }
+    .section5 .section5_p1{
+      width: auto;
+      font-size: 20px;
+  line-height: 28px;
+    }
+    .section5 .section5_p2{ 
+      width: auto;
+      font-size: 20px;
+      line-height: 28px;
+      margin-top: 20px;
+      height:70px ;
+    }
+    
+  
+    
+}

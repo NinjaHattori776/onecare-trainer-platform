@@ -1,0 +1,1 @@
+<h1>Hello {{session('user_id')}} <strong>Trainer</strong></h1>

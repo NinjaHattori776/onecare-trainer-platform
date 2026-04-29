@@ -1,0 +1,102 @@
+.need-trainer {
+    color: #FFC850;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: Roboto;
+}
+
+.certi-trainer span {
+    color: #FFC850;
+}
+
+.certi-trainer p {
+    color: #B2B2B2
+}
+
+.trainer-img {
+    background-image: url(../img/lines.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.train h6 {
+    color: #FFC850;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: Roboto;
+}
+
+.train span {
+    color: #FFC850;
+}
+
+.train p {
+    color: #B2B2B2;
+    line-height: 15px;
+}
+
+.sform {
+    background-color: #EFEFEF;
+    border: none;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.form {
+    margin-top: 100px;
+}
+
+.lform {
+    background-color: #EFEFEF;
+    border: none;
+    height: 60px;
+}
+
+.gender {
+    margin-top: 15px;
+    color: rgba(0, 0, 0, 0.7);
+    font-family: roboto;
+}
+
+.radio-toolbar {
+    margin: 10px;
+}
+
+.radio-toolbar input[type="radio"] {
+    opacity: 0;
+    position: fixed;
+    width: 0;
+}
+
+.radio-toolbar label {
+    display: inline-block;
+    background-color: #ddd;
+    padding: 10px 20px;
+    font-family: sans-serif, Arial;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.radio-toolbar input[type="radio"]:checked+label {
+    background-color: #FFD64E;
+    color: white;
+}
+
+.regbtn {
+    background: linear-gradient(96.34deg, #F78867 0%, #FFD64E 100%);
+    border-radius: 8px;
+    color: white;
+}
+
+.regbtn:hover {
+    color: white;
+}
+
+
+/* Media Queries */
+
+@media only screen and (min-width: 240px) and (max-width: 480px) {
+    .country-form {
+        margin-top: -12px;
+    }
+}

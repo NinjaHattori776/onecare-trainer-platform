@@ -1,0 +1,50 @@
+button:focus,
+a:focus {
+    outline: 0 !important;
+    border: none!important;
+    box-shadow: none!important;
+}
+
+.contact-img {
+    background-image: url(../img/lines.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.contact h1 {
+    font-family: Roboto;
+    font-size: 50px;
+    font-weight: 900;
+}
+
+.form {
+    background-color: #EFEFEF;
+    border-radius: 10px;
+    height: 60px;
+    border: none;
+}
+
+.form-group textarea {
+    background-color: #EFEFEF;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 30px;
+}
+
+.send-btn {
+    background: linear-gradient(96.34deg, #F78867 0%, #FFD64E 100%);
+    border-radius: 8px;
+    color: white;
+    width: 150px;
+}
+
+.send-btn:hover {
+    color: white;
+}
+
+.map-adress {
+    position: relative;
+    left: 115px;
+    top: 30px;
+    line-height: 14px;
+}

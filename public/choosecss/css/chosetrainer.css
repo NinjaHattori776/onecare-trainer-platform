@@ -1,0 +1,326 @@
+body {
+    background-image: url(../img/Shapes.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+input:focus {
+    outline: none!important;
+    border: 1px solid #FFD64E!important;
+    box-shadow: 0 0 10px #FFD64E!important;
+}
+
+button:focus,
+a:focus {
+    outline: 0 !important;
+    border: none!important;
+    box-shadow: none!important;
+}
+
+.lform {
+    margin-top: 90px;
+    background-color: #EFEFEF;
+    border: none;
+    height: 50px;
+    border-radius: 10px;
+}
+
+
+/* Dropdown */
+
+#toggle {
+    outline: none!important;
+}
+
+.open {
+    background-color: #EFEFEF;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    z-index: 999;
+    position: absolute;
+    top: 140px;
+    display: none;
+}
+
+.sform {
+    background-color: #EFEFEF;
+    border: none;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.trainer-like {
+    margin-top: 80px;
+}
+
+.trainer-like h3 {
+    color: #4D4D4D;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: Roboto;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 40px rgba(0, 0, 0, 0.061);
+    border: none;
+    margin-bottom: 50px;
+}
+
+.card:hover {
+    cursor: pointer;
+}
+
+.bella-text {
+    font-family: Roboto;
+    font-weight: 700;
+    color: #4D4D4D;
+    font-size: 28px;
+    margin-left: 15px;
+}
+
+.bella-img {
+    color: #FFC850;
+    margin-top: 5px;
+    margin-left: 15px;
+}
+
+.card-text {
+    color: #B3B3B3;
+    font-size: 18px;
+    line-height: 21px;
+}
+
+.bella-price {
+    color: #F78867;
+    font-size: 18px;
+    font-weight: 400;
+    position: relative;
+    top: 20px;
+}
+
+
+/* When card is clicked */
+
+.card:focus {
+    background-color: #F78867!important;
+    transition: 1s;
+}
+
+.card:focus .corner {
+    background-color: white!important;
+    transition: 1s;
+}
+
+.card:focus .corner .fa-heart {
+    color: #F78867!important;
+    transition: 1s;
+}
+
+.card:focus .bella-text {
+    color: white!important;
+    transition: 1s;
+}
+
+.card:focus .card-text {
+    color: white!important;
+    transition: 1s;
+}
+
+.card:focus .bella-price {
+    color: white!important;
+    transition: 1s;
+}
+
+
+/* second card */
+
+.martin-text {
+    font-family: Roboto;
+    font-weight: 700;
+    color: #4D4D4D;
+    font-size: 28px;
+}
+
+.martin-price {
+    color: #F78867;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+/* third card */
+
+.jhon-text {
+    font-family: Roboto;
+    font-weight: 700;
+    color: #4D4D4D;
+    font-size: 28px;
+}
+
+.jhon-price {
+    color: #F78867;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+/* fourth card */
+
+.arsalan-text {
+    font-family: Roboto;
+    font-weight: 700;
+    color: #4D4D4D;
+    font-size: 28px;
+}
+
+.arsalan-price {
+    color: #F78867;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+/* fifth card */
+
+.shadow-text {
+    font-family: Roboto;
+    font-weight: 700;
+    color: #4D4D4D;
+    font-size: 28px;
+}
+
+.shadow-price {
+    color: #F78867;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+/* fifth card */
+
+.sny-text {
+    font-family: Roboto;
+    font-weight: 700;
+    color: #4D4D4D;
+    font-size: 28px;
+}
+
+.sny-price {
+    color: #F78867;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.drop-para {
+    color: gray;
+}
+
+.drop-radio {
+    float: right;
+}
+
+input[type='radio']:after {
+    width: 15px;
+    height: 15px;
+    border-radius: 15px;
+    top: -2px;
+    left: -1px;
+    position: relative;
+    background-color: #A7A7A7;
+    content: '';
+    display: inline-block;
+    visibility: visible;
+    border: 3px solid white;
+}
+
+input[type='radio']:checked:after {
+    width: 15px;
+    height: 15px;
+    border-radius: 15px;
+    top: -2px;
+    left: -1px;
+    position: relative;
+    background-color: #ffa500;
+    content: '';
+    display: inline-block;
+    visibility: visible;
+    border: 3px solid white;
+}
+
+
+/* Input type Range */
+
+
+/* input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 1px;
+    cursor: pointer;
+    animate: 0.2s;
+    background: #A7A7A7!important;
+} */
+
+input[type="range"] {
+    -webkit-appearance: none;
+    margin-right: 15px;
+    width: 200px;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 5px;
+    background-size: 70% 100%;
+    background-repeat: no-repeat;
+    background-color: #a7a7a7;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: #FFC850;
+    cursor: pointer;
+    box-shadow: 0 0 2px 0 #555;
+    transition: background .3s ease-in-out;
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+    -webkit-appearance: none;
+    box-shadow: none;
+    border: none;
+    background: transparent;
+}
+
+
+/* Media Queries */
+
+@media only screen and (min-width: 240px) and (max-width: 480px) {
+    .top-sort {
+        position: relative;
+        margin-top: -33px;
+        margin-bottom: 20px;
+    }
+    .trainer-like {
+        margin-top: 0px;
+        text-align: center;
+    }
+    .corner {
+        top: -215px!important;
+    }
+}
+
+@media only screen and (min-width: 760px) and (max-width: 960px) {
+    .bella-text,
+    .bella-img {
+        margin-left: 40px;
+    }
+    .trainer-like h3 {
+        text-align: center;
+    }
+    .open {
+        width: 140%;
+    }
+}

@@ -1,0 +1,29 @@
+* text=auto
+CHANGELOG.md export-ignore
+
+# Mark all public static assets as vendored so PHP shows as primary language
+public/admin/** linguist-vendored
+public/trainer/** linguist-vendored
+public/customer/** linguist-vendored
+public/homepagecss/** linguist-vendored
+public/bookingpanelcss/** linguist-vendored
+public/choosecss/** linguist-vendored
+public/clientregistercss/** linguist-vendored
+public/contactcss/** linguist-vendored
+public/sajjalabout/** linguist-vendored
+public/sajjalcss/** linguist-vendored
+public/sajjaltrainer/** linguist-vendored
+public/trainercss/** linguist-vendored
+public/welcomebackcss/** linguist-vendored
+
+# Binary assets
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.ico binary
+*.eot binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.svg binary
